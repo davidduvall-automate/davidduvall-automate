@@ -1,16 +1,23 @@
-## Hi there 👋
+# David DuVall — Agentic AI Architect & Principal QA Engineer
 
-<!--
-**davidduvall-automate/davidduvall-automate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+20+ years in enterprise quality engineering, test automation architecture, and SDLC transformation. Focused on **deterministic guardrails for agentic AI workflows**, **schema-driven QA pipelines**, and **modern Playwright / Python / TypeScript automation**.
 
-Here are some ideas to get you started:
+- **Location:** Phoenix, AZ
+- **LinkedIn:** [linkedin.com/in/thedavidduvall](https://www.linkedin.com/in/thedavidduvall)
+- **Email:** david.e.duvall@gmail.com
+- **Focus:** QA Automation Leadership • Agentic AI Engineering • LLM Evaluation & Governance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Architecture
+
+| Repository | What It Demonstrates | Stack |
+|---|---|---|
+| **[`agentic-rbst-pipeline`](https://github.com/davidduvall-automate/agentic-rbst-pipeline)** | Multi-stage **Spec → Gherkin → Requirement Analysis → Test Case** AI skill pipeline with a **Human-in-the-Loop approval gate**, JSON-first single source of truth, and a hard deterministic validation gate. | Claude Code Skills, Python, JSON Schema, Pytest, Node.js, GitHub Actions |
+
+---
+
+### Core Engineering Principles
+- **Constrain non-deterministic agents with deterministic gates:** LLMs author; JSON Schemas, closed enums, and CI validators enforce.
+- **Human-in-the-Loop by risk tier:** Explicit approval checkpoints before requirements lock or downstream systems mutate.
+- **Clean separation of concerns:** Core authoring and validation logic stays portable and credential-free.
